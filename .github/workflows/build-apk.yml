@@ -22,9 +22,11 @@ jobs:
         with:
           gradle-version: '8.9'
 
+      
       - name: Install Android SDK
         run: |
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
 
       - name: Extract project
         run: |
